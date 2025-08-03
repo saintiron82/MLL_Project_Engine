@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mll-project-engine"
+version = "0.1.0"
+description = "완전한 MLL 프로젝트 도메인 관리 패키지"
+authors = [
+    { name = "MLL Team" }
+]
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = []
